@@ -8,6 +8,7 @@
 #ifndef BABELTRACE_PLUGINS_CTF_COMMON_SRC_ITEM_SEQ_LOGGING_ITEM_VISITOR_HPP
 #define BABELTRACE_PLUGINS_CTF_COMMON_SRC_ITEM_SEQ_LOGGING_ITEM_VISITOR_HPP
 
+#include <sstream>
 #include <string>
 
 #include "cpp-common/bt2c/logging.hpp"
